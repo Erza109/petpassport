@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Login | PetPassport</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="account-page" data-page="login.html">
+    <div class="app">
+      <aside class="sidebar">
+        <a class="brand" href="index.html"
+          ><img class="brand-icon" src="assets/icons/logo.svg" alt=""> PetPassport</a
+        >
+        <p class="menu-title">MENU</p>
+        <nav>
+          <a class="" href="dashboard.html">Dashboard</a
+          ><a class="" href="pets.html">My Pets</a
+          ><a class="" href="appointments.html">Appointments</a
+          ><a class="" href="health.html">Health</a
+          ><a class="" href="food.html">Food</a>
+        </nav>
+        <a class="profile-button" href="login.html"
+          ><span class="profile-icon"
+            ><img src="assets/icons/user.svg" alt="" /></span
+          ><span
+            ><strong>Profile</strong
+            ><small>Sign in to your account</small></span
+          ></a
+        >
+      </aside>
+      <main>
+        <header class="topbar">
+          <div><strong>Login</strong><span>Welcome to PetPassport</span></div>
+          <a href="pets.html" class="top-link">My Pets <span>↗</span></a>
+        </header>
+        <section class="content">
+          <div class="auth">
+            <h1>Welcome back!</h1>
+            <p>Sign in to view your pets’ passports.</p>
+            <form id="auth-form">
+              <label>Email<input type="email" name="email" required /></label
+              ><label
+                >Password<input
+                  type="password"
+                  name="password"
+                  required /></label
+              ><label class="check"
+                ><input type="checkbox" id="show-password" /> Show
+                password</label
+              ><button>Sign in</button>
+            </form>
+            <p>Don’t have an account? <a href="register.html">Register</a></p>
+          </div>
+        </section>
+        <footer>PetPassport · Caring for our friends</footer>
+      </main>
+    </div>
+    <script src="js/app.js"></script>
+  </body>
+</html>
