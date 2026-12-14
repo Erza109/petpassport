@@ -1,0 +1,93 @@
+/* Register page styles */
+.auth {
+  max-width: 460px;
+  margin: 40px auto;
+}
+.auth form {
+  background: #fff;
+  box-shadow: 0 12px 45px #61587d10;
+}
+.auth label {
+  margin-bottom: 16px;
+}
+.check input {
+  width: auto;
+  display: inline;
+  margin-right: 6px;
+}
+.auth button {
+  width: 100%;
+}
+body.account-page main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+body.account-page .content {
+  width: 100%;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+}
+body.account-page .auth {
+  width: 100%;
+  max-width: 360px;
+  margin: 0;
+  text-align: center;
+}
+body.account-page .auth h1 {
+  font-size: 30px;
+  letter-spacing: -0.7px;
+}
+body.account-page .auth > p {
+  font-size: 14px;
+  margin: 10px 0 26px;
+}
+body.account-page .auth form {
+  padding: 0;
+  margin: 0;
+  text-align: left;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+}
+body.account-page .auth label {
+  margin-bottom: 18px;
+}
+body.account-page .auth input:not([type="checkbox"]) {
+  min-height: 48px;
+  border-color: #e5e2ed;
+  background: #faf9fc;
+}
+body.account-page .auth input:focus {
+  background: white;
+}
+body.account-page .auth .check {
+  color: #777184;
+  font-weight: normal;
+}
+body.account-page .auth button {
+  min-height: 48px;
+}
+body.account-page .auth form + p {
+  margin: 24px 0 0;
+}
+body.account-page .auth form + p a {
+  font-weight: bold;
+  text-decoration: none;
+}
+body.account-page .auth form + p a:hover {
+  text-decoration: underline;
+}
+@media (max-width: 600px) {
+body.account-page main {
+    min-height: auto;
+  }
+body.account-page .content {
+    min-height: 520px;
+    padding: 48px 24px;
+  }
+}
