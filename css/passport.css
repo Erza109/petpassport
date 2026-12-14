@@ -1,0 +1,60 @@
+/* Passport page styles */
+.columns,
+.stats {
+  display: flex;
+  gap: 18px;
+}
+.columns > *,
+.stats > * {
+  flex: 1;
+}
+.stats {
+  margin: 22px 0;
+}
+.stat {
+  background: white;
+  border: 1px solid #eeeaf6;
+  border-radius: 15px;
+  padding: 20px;
+}
+.stat strong {
+  display: block;
+  font-size: 25px;
+  color: #6e59b5;
+  margin-top: 10px;
+}
+@media (max-width: 850px) {
+.columns {
+    flex-direction: column;
+  }
+}
+@media (max-width: 600px) {
+.stats {
+    flex-wrap: wrap;
+  }
+.stats > * {
+    flex: 1 1 40%;
+  }
+}
+.passport-heading {
+  margin-top: 24px;
+}
+.passport-heading .pet-id {
+  background: #eeeafa;
+  padding: 10px 14px;
+  border-radius: 10px;
+}
+.passport-heading h1 {
+  margin-top: 8px;
+}
+@media (max-width: 1000px) {
+.stats {
+    flex-wrap: wrap;
+  }
+.stats .stat {
+    flex: 1 1 40%;
+    min-width: 0;
+  }
+}
+.stats > *,
+.columns > * { min-width: 0; }

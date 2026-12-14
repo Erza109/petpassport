@@ -1,0 +1,10 @@
+/* Food page styles */
+.fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+.fields label {
+  flex: 1 1 220px;
+}
